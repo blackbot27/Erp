@@ -1,0 +1,6 @@
+{
+  "name": "MERCHAI ERP",
+  "description": "All-in-One AI-Powered Garments Industry ERP & SaaS Platform — Smart Factory. Intelligent Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
